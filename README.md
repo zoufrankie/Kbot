@@ -18,7 +18,7 @@ You will need Python 3.8+ installed. Install the required libraries via your ter
 ```bash
 pip install opencv-python numpy mss pyautogui
 ```
-📂 Required Files
+## 📂 Required Files
 To run the bot, you need to place three template images in your Downloads folder (or in the same folder as the script).
 
 reaction1.png
