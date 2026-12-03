@@ -64,7 +64,7 @@ MONITOR_INDEX	Set to 1 for your primary (left) monitor, or 2 for your secondary 
 TEXT_BOX_Y_OFFSET	If the red crosshairs are clicking too high or low, increase or decrease this number (e.g., 80, 100).
 TEST_MODE	Set to True to make the bot wait only 5 seconds between drops instead of the standard ~10 minutes.
 TEST_CLICK_MODE	Set to True to test clicking reaction2 and reaction3. It skips the drop command and waits, letting you manually spawn cards to test the clicking accuracy.
-🕒 Bot Cycle Explanation
+## 🕒 Bot Cycle Explanation
 Waits between 9 minutes 50 seconds and 10 minutes (randomized).
 
 The current "Dropper" account types k!d and presses Enter.
