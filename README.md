@@ -37,7 +37,7 @@ Crop them very tightly (just the emoji, no background).
 
 Save them exactly as reaction1.png, reaction2.png, and reaction3.png.
 
-🚀 How to Use
+## 🚀 How to Use
 1. Monitor Setup
 For the bot to work perfectly, your Discord windows must be arranged in a 2x2 grid on the target monitor.
 
