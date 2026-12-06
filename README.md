@@ -81,5 +81,5 @@ The bot finds Card 3, double-clicks it.
 
 The "Dropper" role rotates to the next window, and the cycle repeats.
 
-## ⚠️ Disclaimer
+## ⚠️ Disclaimer 
 This script is for educational purposes. Automating user actions on Discord (self-botting) violates Discord's Terms of Service. Using this bot may result in your accounts being flagged, rate-limited, or banned. Use at your own risk.
